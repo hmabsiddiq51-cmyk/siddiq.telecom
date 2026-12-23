@@ -1,2 +1,2 @@
-# siddiq.telecom
+# index.html
 SIDDIQ STORE
