@@ -1,0 +1,2 @@
+# siddiq.telecom
+SIDDIQ STORE
